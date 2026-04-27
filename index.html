@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wahid Grocery Store - Fresh Groceries Online</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <style>
+    .logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: block;
+    text-decoration: none;
+}
+
+.main-logo {
+    height: 60px;       /* Adjust height to fit your header */
+    width: auto;        /* Maintains aspect ratio */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.main-logo:hover {
+    transform: scale(1.05); /* Subtle zoom effect on hover */
+}
+
+</style>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Wahid Grocery Logo" class="main-logo">
+            </a>
+        </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-right">
+                <a href="cart.html" class="cart-link">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Image Slider -->
+        <section class="slider-section">
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/image1.png" alt="Fresh Groceries" class="slider-image">
+                    <img src="images/image2.png" alt="Lays" class="slider-image">
+                    <img src="images/image3.png" alt="Beauty Products" class="slider-image">
+                    <img src="images/image4.png" alt="Beauty Products" class="slider-image">
+                </div>
+                <button class="slider-btn slider-btn-prev" id="prevBtn">❮</button>
+                <button class="slider-btn slider-btn-next" id="nextBtn">❯</button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+<style>
+/* Categories Section */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.category-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #22c55e; /* Light Green highlight */
+}
+
+.category-img-container {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+    border-radius: 0%; /* Circular Design */
+    overflow: hidden;
+    background: #f9fafb;
+}
+
+.category-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover .category-image {
+    transform: scale(1.1);
+}
+
+.category-name {
+    font-size: 1rem;
+    color: #374151;
+    font-weight: 600;
+}
+</style>
+        <!-- Categories Grid -->
+<section class="categories-section">
+    <h2>Shop by Category</h2>
+    <div class="categories-grid" id="categoriesGrid">
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=01000'">
+            <div class="category-img-container">
+                <img src="images/dairy.jpg" alt="Dairy & Eggs" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Dairy & Eggs</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=02000'">
+            <div class="category-img-container">
+                <img src="images/bakery.jpg" alt="Bakery & Breakfast" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Bakery & Breakfast</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=03000'">
+            <div class="category-img-container">
+                <img src="images/grocery.jpg" alt="Grocery & Staples" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Grocery & Staples</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=04000'">
+            <div class="category-img-container">
+                <img src="images/spices.jpg" alt="Spices & Condiments" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Spices & Condiments</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=05000'">
+            <div class="category-img-container">
+                <img src="images/snacks.jpg" alt="Snacks & Baverages" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Snacks & Baverages</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=11000'">
+            <div class="category-img-container">
+                <img src="images/noodles.jpg" alt="Pasta & Noodles" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Pasta & Noodles</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=08000'">
+            <div class="category-img-container">
+                <img src="images/babycare.jpg" alt="Baby Care" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Baby Care</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=10000'">
+            <div class="category-img-container">
+                <img src="images/cosmetics.jpg" alt="Beauty & Cosmetics" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Beauty & Cosmetics</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=07000'">
+            <div class="category-img-container">
+                <img src="images/personalcare.jpg" alt="Personal Care" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Personal Care</h3>
+            </div>
+        </div>
+
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=09000'">
+            <div class="category-img-container">
+                <img src="images/stationary.jpg" alt="Stationary and Office Essentials" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Stationary & Office Essentials</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=06000'">
+            <div class="category-img-container">
+                <img src="images/households.jpg" alt="Household & Cleaning" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Household & Cleaning</h3>
+            </div>
+        </div>
+
+        <div class="category-card" onclick="window.location.href = 'categories.html?id=12000'">
+            <div class="category-img-container">
+                <img src="images/disposables.jpg" alt="Disposables" class="category-image">
+            </div>
+            <div class="category-info">
+                <h3 class="category-name">Disposables</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Featured Products -->
+        <section class="featured-section">
+            <h2>Featured Products</h2>
+            <div class="featured-products" id="featuredProducts">
+                <!-- Products will be loaded here -->
+                <div class="skeleton-product"></div>
+                <div class="skeleton-product"></div>
+                <div class="skeleton-product"></div>
+                <div class="skeleton-product"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="contact-container">
+                <h2>Get In Touch</h2>
+                <p>Have questions? We're here to help!</p>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>Park View City, Lahore, Pakistan</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+923264171071">+92 326 417 1071</a></p>
+                        <p><small>(Also on WhatsApp)</small></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Wahid Grocery Store provides fresh, quality groceries delivered to your doorstep.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+923264171071">+92 326 417 1071</a></p>
+                <p>Email: <a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wahid Grocery Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

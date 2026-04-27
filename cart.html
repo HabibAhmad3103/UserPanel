@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Wahid Grocery Store</title>
+    <link rel="stylesheet" href="styles/cart.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <style>
+    .logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: block;
+    text-decoration: none;
+}
+
+.main-logo {
+    height: 60px;       /* Adjust height to fit your header */
+    width: auto;        /* Maintains aspect ratio */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.main-logo:hover {
+    transform: scale(1.05); /* Subtle zoom effect on hover */
+}
+
+</style>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Wahid Grocery Logo" class="main-logo">
+            </a>
+        </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-right">
+                <a href="cart.html" class="cart-link">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-main">
+        <div class="cart-container">
+            <h1>Shopping Cart</h1>
+
+            <div class="cart-content">
+                <!-- Cart Items -->
+                <section class="cart-items-section">
+                    <div class="cart-items" id="cartItems">
+                        <div class="empty-cart">
+                            <p>Your cart is empty</p>
+                            <a href="products.html" class="continue-shopping-btn">Continue Shopping</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Cart Summary -->
+                <aside class="cart-summary">
+                    <h2>Order Summary</h2>
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotalAmount">Rs. 0.00</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Quantity:</span>
+                        <span id="totalQuantity">0 items</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="totalAmount">Rs. 0.00</span>
+                    </div>
+                    <button class="place-order-btn" id="placeOrderBtn">Place Order</button>
+                    <button class="empty-cart-btn" id="emptyCartBtn">Empty Cart</button>
+                </aside>
+            </div>
+        </div>
+
+        <!-- Checkout Modal -->
+        <div class="modal" id="checkoutModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Checkout</h2>
+                    <button class="close-modal" onclick="closeCheckoutModal()">&times;</button>
+                </div>
+                <form class="checkout-form" id="checkoutForm">
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">Address</label>
+                        <textarea id="customerAddress" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <h3>Order Total: <span id="finalTotal">Rs. 0.00</span></h3>
+                    </div>
+                    <button type="submit" class="submit-order-btn">Confirm Order</button>
+                    <button type="button" class="cancel-btn" onclick="closeCheckoutModal()">Cancel</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Wahid Grocery Store provides fresh, quality groceries delivered to your doorstep.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+923264171071">+92 326 417 1071</a></p>
+                <p>Email: <a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wahid Grocery Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>

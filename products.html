@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Wahid Grocery Store</title>
+    <link rel="stylesheet" href="styles/products.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <style>
+    .logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: block;
+    text-decoration: none;
+}
+
+.main-logo {
+    height: 60px;       /* Adjust height to fit your header */
+    width: auto;        /* Maintains aspect ratio */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.main-logo:hover {
+    transform: scale(1.05); /* Subtle zoom effect on hover */
+}
+
+</style>
+
+<style>
+    .products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.header-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.search-box input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 250px;
+}
+</style>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Wahid Grocery Logo" class="main-logo">
+            </a>
+        </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-right">
+                <a href="cart.html" class="cart-link">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="products-main">
+        <div class="products-container">
+            <!-- Sidebar with Filters -->
+            <aside class="sidebar">
+                <h3>Categories</h3>
+                <div class="categories-list" id="categoriesList">
+                    <div class="skeleton-item"></div>
+                    <div class="skeleton-item"></div>
+                    <div class="skeleton-item"></div>
+                </div>
+            </aside>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <div class="products-header">
+                    <h1>All Products</h1>
+                    <div class="header-controls">
+                        <div class="search-box">
+                            <input type="text" id="searchInput" placeholder="Search products..." onkeyup="applyFilters()">
+                        </div>
+                        <div class="sort-controls">
+                            <select id="sortSelect" class="sort-select" onchange="applyFilters()">
+                                <option value="default">Sort by Default</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name">Name: A to Z</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="products-grid" id="productsGrid">
+                    <div class="skeleton-product"></div>
+                    <div class="skeleton-product"></div>
+                    <div class="skeleton-product"></div>
+                    <div class="skeleton-product"></div>
+                </div>
+                <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                    <p>Loading more products...</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Wahid Grocery Store provides fresh, quality groceries delivered to your doorstep.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+923264171071">+92 326 417 1071</a></p>
+                <p>Email: <a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wahid Grocery Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+    <script src="js/products.js"></script>
+</body>
+</html>

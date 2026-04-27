@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Wahid Grocery Store</title>
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <style>
+    .logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link {
+    display: block;
+    text-decoration: none;
+}
+
+.main-logo {
+    height: 60px;       /* Adjust height to fit your header */
+    width: auto;        /* Maintains aspect ratio */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.main-logo:hover {
+    transform: scale(1.05); /* Subtle zoom effect on hover */
+}
+
+</style>
+
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Wahid Grocery Logo" class="main-logo">
+            </a>
+        </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="header-right">
+                <a href="cart.html" class="cart-link">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <div class="contact-container">
+            <h1>Contact Us</h1>
+            <p class="subtitle">Get in touch with Wahid Grocery Store. We're here to help!</p>
+
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <section class="contact-info-section">
+                    <div class="contact-card">
+                        <div class="card-icon">📍</div>
+                        <h2>Visit Us</h2>
+                        <p>Park View City<br>Lahore, Pakistan</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="card-icon">📱</div>
+                        <h2>Call Us</h2>
+                        <p><a href="tel:+923264171071">+92 326 417 1071</a></p>
+                        <p class="phone-note">Available on WhatsApp too</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="card-icon">✉️</div>
+                        <h2>Email Us</h2>
+                        <p><a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="card-icon">👤</div>
+                        <h2>Manager</h2>
+                        <p>Zeeshan Khalil</p>
+                        <p class="manager-note">Manager, Wahid Grocery Store</p>
+                    </div>
+                </section>
+
+                <!-- Map Section -->
+                <section class="map-section">
+                    <h2>Our Location</h2>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.896471999924!2d74.34027732346863!3d31.507393324237597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919a3a0f0f0f0f1%3A0x0!2sPark%20View%20City%2C%20Lahore!5e0!3m2!1sen!2s!4v1234567890" 
+                                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Quick Message Section -->
+            <section class="quick-contact-section">
+                <h2>Quick Contact</h2>
+                <p>Have a question? Send us a message and we'll get back to you soon!</p>
+                <div class="quick-buttons">
+                    <a href="tel:+923264171071" class="quick-btn phone-btn">
+                        <span>📞</span> Call Us
+                    </a>
+                    <a href="https://wa.me/923264171071" class="quick-btn whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp
+                    </a>
+                    <a href="mailto:wahidgrocerystore@gmail.com" class="quick-btn email-btn">
+                        <span>✉️</span> Email Us
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Wahid Grocery Store provides fresh, quality groceries delivered to your doorstep.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+923264171071">03264171071</a></p>
+                <p>Email: <a href="mailto:wahidgrocerystore@gmail.com">wahidgrocerystore@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wahid Grocery Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>
